@@ -21,9 +21,11 @@
 
 | Ημερομηνία | Τι | Πηγή | Επίπεδο |
 |---|---|---|---|
+| **2026-05-09 09:31** | Πρώτη αναφορά «Hermes Memory» σε συζήτηση | claude.ai export | **Α** |
 | **2026-05-30** | Repo `ppetrakis86-tech/hermes-memory-system` (public): Hermes Memory Vault protocol, 12 commits την ίδια μέρα (18:50–20:59 ώρα Ελλάδας) | GitHub | Α/Β |
 | 2026-05-30 17:29 | Φάκελος Drive «Hermes File System (Rag)» | Drive createdTime, id `13Huaon7YfrQDx9w_eJOj0fTV4YgNuEjJ` | Α (το όνομα) |
 | 2026-06-23 01:30 | Φάκελος Drive «Hermes Shared Memory Vault» | Drive createdTime, id `107ZzPJLK3YUUhFLeRJ5J3Z2k41Eqzf56` | Α |
+| **2026-06-23 05:36** | Πρώτη αναφορά «HFS / Hermes File System» σε συζήτηση· emotional tagging 23:32 | claude.ai export | **Α** |
 | 2026-06-25 12:29 | «HFS Memory Spec.md»: FastAPI bridge + ChromaDB + RAG, κλίμακα έντασης 0–5 | Drive modifiedTime, id `1YtAQlJZ6zVyJrEY2ZVxITFyNn3uQgC8t` | Β |
 | 2026-06-27 18:30 | «HFS_EMOTIONAL_TAGGING_v1.md» (Checkpoint #1, v0.2) | Drive modifiedTime | Β |
 | **2026-06-29 07:08** | Repo `ppetrakis86-tech/hermes-file-system-archive` (private, archived) δημιουργείται | GitHub `created_at` | **Α** |
@@ -51,6 +53,24 @@
 | 2026-12-17 | Νέο repo `hermes-file-system` (clean start, schema v3) | GitHub | Α |
 | 2026-12-19 | Αυτό το repo, με `EVIDENCE.sha256.md` | GitHub | Α (από εδώ και πέρα) |
 
+## Τι δείχνουν τα claude.ai exports
+
+Μέσα στο export της 08/12/2026 (951 συζητήσεις), η πρώτη εμφάνιση κάθε όρου σε μήνυμα, με το `created_at` του server:
+
+| Όρος | Πρώτη εμφάνιση (UTC) | Επίπεδο |
+|---|---|---|
+| «Hermes Memory» | 2026-05-09 09:31 | Α |
+| «HFS» / «Hermes File System» | 2026-06-23 05:36 | Α |
+| emotional tagging | 2026-06-23 23:32 | Α |
+| bridge (`hermes_bridge`) | 2026-07-14 21:33 | Α |
+| HMP | 2026-07-17 03:07 | Α |
+| HMV, HDM | 2026-08-05 20:12 | Α |
+| CAD (Cause and Decay) | 2026-09-26 18:30 | Α |
+| HSP (Hippocampal Sleep) | 2026-10-06 15:40 | Α |
+
+Τα ίδια ακριβώς για «Hermes Memory», «HFS» και emotional tagging βρίσκονται και στο παλαιότερο export
+(φάκελος «05092026», συζητήσεις έως 24/06/2026). Τα αποτυπώματα όλων των exports: `exports/EXPORTS.sha256.md`.
+
 ## Τα claude.ai data exports
 
 Ο Πέτρος έχει κατεβάσει αρκετά data exports του claude.ai σε διάφορες ημερομηνίες. Είναι η πιο πλήρης πηγή
@@ -73,6 +93,5 @@
 
 ## Τι θα το έκανε πιο δυνατό
 
-- Τα hash των claude.ai exports σε αυτό το repo (βλ. παραπάνω).
 - Χρονοσφραγίδα του `EVIDENCE.sha256.md` σε ανεξάρτητη υπηρεσία (π.χ. OpenTimestamps).
 - Να μείνουν ανέγγιχτα τα `hermes-memory-system` και `hermes-file-system-archive`: είναι οι παλαιότερες αποδείξεις στο GitHub.
